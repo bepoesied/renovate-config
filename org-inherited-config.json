@@ -8,7 +8,7 @@
     ":disableDependencyDashboard"
   ],
   "rebaseWhen": "conflicted",
-  "platformAutomerge": false,
+  "platformAutomerge": true,
   "vulnerabilityAlerts": {
     "enabled": false
   },
